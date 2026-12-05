@@ -339,6 +339,67 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .reveal.in{opacity:1;transform:none}
 
+
+/* ---------- actualité et articles ---------- */
+.menu{overflow-y:auto}
+.menu nav a{font-size:clamp(1.7rem,7.4vw,2.7rem)}
+.menu-open .menu nav a:nth-child(8){transition-delay:.43s}
+.menu-open .menu nav a:nth-child(9){transition-delay:.48s}
+.news{display:grid;gap:22px;margin-top:40px}
+.nitem{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease}
+.nitem:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,28,112,.14)}
+.nitem:focus-visible,.aitem a:focus-visible,.filters button:focus-visible,.reader-close:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ncover{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,var(--royal-night),var(--royal));overflow:hidden}
+.ncover img{width:100%;height:100%;object-fit:cover;display:block}
+.ncover .nph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-family:var(--serif);font-size:1.5rem;font-weight:600;letter-spacing:.04em;padding:16px;text-align:center}
+.ncount{position:absolute;right:10px;bottom:10px;background:rgba(7,20,82,.82);color:var(--white);font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px}
+.nbody{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.ntag{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+.nbody h3{font-size:1.35rem;color:var(--royal-night);line-height:1.2}
+.nmeta{font-size:.9rem;color:var(--ink-soft)}
+.nbody p{color:var(--ink-soft);margin:0}
+.nmore{margin-top:6px;font-weight:700;color:var(--royal)}
+.empty{margin-top:40px;padding:28px 24px;border:1.5px dashed var(--gold);border-radius:18px;color:var(--ink-soft);max-width:38rem}
+.empty b{color:var(--royal-night)}
+.sec-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+.btn--ghost{border-color:var(--royal);color:var(--royal)}
+.btn--ghost:hover{background:var(--royal);color:var(--white)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.filters button{font:inherit;font-weight:600;font-size:.92rem;min-height:44px;padding:0 1.1em;border-radius:999px;border:1.5px solid var(--royal);background:transparent;color:var(--royal);cursor:pointer;transition:background-color .2s,color .2s}
+.filters button[aria-pressed="true"]{background:var(--royal);color:var(--white)}
+.arts{display:grid;gap:18px;margin-top:28px}
+.aitem{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.aitem h3{font-size:1.3rem;color:var(--royal-night);line-height:1.25}
+.aitem p{margin:0;color:var(--ink-soft)}
+.aitem .nmeta{font-size:.88rem}
+.aitem a,.aitem button.alink{align-self:flex-start;margin-top:6px;font:inherit;font-weight:700;color:var(--royal);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.aitem .soon{margin-top:6px;font-size:.88rem;font-weight:600;color:var(--gold-deep)}
+dialog.reader{border:0;padding:0;width:min(760px,100%);max-width:100%;max-height:100dvh;height:auto;border-radius:20px;background:var(--white);color:var(--ink);overflow:auto}
+dialog.reader::backdrop{background:rgba(7,20,82,.78)}
+.reader-in{padding:28px 22px 36px}
+.reader-close{position:sticky;top:0;float:right;margin:-8px -6px 0 0;width:44px;height:44px;border-radius:50%;border:0;background:var(--royal-night);color:var(--white);font-size:1.4rem;cursor:pointer;z-index:2}
+.reader h3{font-size:clamp(1.6rem,6vw,2.2rem);color:var(--royal-night);margin:8px 0 6px;line-height:1.15}
+.reader .nmeta{margin-bottom:14px}
+.reader p{margin:0 0 14px}
+.gal{display:grid;gap:14px;margin-top:20px}
+.gal figure{margin:0}
+.gal img{width:100%;height:auto;border-radius:12px;display:block}
+.gal figcaption{font-size:.88rem;color:var(--ink-soft);margin-top:6px}
+body.noscroll{overflow:hidden}
+@media (min-width:720px){
+  .news{grid-template-columns:repeat(2,1fr)}
+  .arts{grid-template-columns:repeat(2,1fr)}
+  .reader-in{padding:36px 40px 44px}
+  .gal{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1000px){
+  .news{grid-template-columns:repeat(3,1fr)}
+  .nav-desktop{gap:20px}
+}
+@media (min-width:720px) and (max-width:1279px){header .brand span{display:none}}
+.nav-desktop a{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.nitem{transition:none}.nitem:hover{transform:none}}
+
 /* ---------- grands écrans ---------- */
 @media (min-width:720px){
   .brand span{display:block}
@@ -409,6 +470,8 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
       <a href="#poles">Sections</a>
       <a href="#organisation">Organisation</a>
       <a href="#departements">Départements</a>
+      <a href="#actualites">Actualité</a>
+      <a href="#articles">Articles</a>
       <a href="#rejoindre">Rejoindre</a>
       <a href="#valeurs">Valeurs</a>
       <a href="#textes">Statuts</a>
@@ -423,6 +486,8 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
     <a href="#poles">Sections scientifiques</a>
     <a href="#organisation">Organisation</a>
     <a href="#departements">Directions et départements</a>
+    <a href="#actualites">Actualité du HES</a>
+    <a href="#articles">Articles et réflexion</a>
     <a href="#rejoindre">Rejoindre le HES</a>
     <a href="#valeurs">Nos valeurs</a>
     <a href="#textes">Statuts et règlement</a>
@@ -734,6 +799,36 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
         <p>Garant de l’image et de l’ordre protocolaire du HES lors de ses assemblées, colloques et événements, avec quatre pôles : accueil et placement, relations avec les personnalités, cérémonie, logistique de salle.</p>
         <dl class="team"><div><dt>Directeur du Protocole</dt><dd>YAO Emmanuel</dd></div></dl>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Actualité du HES ===== -->
+<section class="section" id="actualites" aria-labelledby="h-act">
+  <div class="wrap">
+    <hr class="rule">
+    <h2 id="h-act" class="reveal">Actualité du HES</h2>
+    <p class="intro reveal">Masterclass, conférences, partenariats : les activités que le HES a organisées ou auxquelles il a pris part, en images.</p>
+    <div class="news" id="news-list"></div>
+    <div class="empty" id="news-empty" hidden><b>Les premières activités arrivent.</b> Suivez le HES sur ses réseaux pour ne rien manquer.</div>
+    <div class="sec-cta reveal">
+      <a class="btn btn--gold" href="https://whatsapp.com/channel/0029VbAoaUOCsU9XOo5Db51G" target="_blank" rel="noopener">Suivre la chaîne WhatsApp</a>
+      <a class="btn btn--ghost" href="https://www.linkedin.com/company/hub-dexcellence-strategique/" target="_blank" rel="noopener">Le HES sur LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Articles et Réflexion stratégique ===== -->
+<section class="section section--mist" id="articles" aria-labelledby="h-art">
+  <div class="wrap">
+    <hr class="rule">
+    <h2 id="h-art" class="reveal">Articles et Réflexion stratégique</h2>
+    <p class="intro reveal">Analyses, notes et points de vue produits par les Sections du HES. Penser, comprendre, puis éclairer la décision.</p>
+    <div class="filters" id="art-filters" role="group" aria-label="Filtrer les articles par section" hidden></div>
+    <div class="arts" id="art-list"></div>
+    <div class="empty" id="art-empty" hidden><b>Les premières publications arrivent.</b> Les analyses des Sections seront disponibles ici.</div>
+    <div class="sec-cta reveal">
+      <a class="btn btn--royal" href="mailto:hes.contacts@gmail.com?subject=Proposition%20d%E2%80%99article%20pour%20le%20HES">Proposer un article</a>
     </div>
   </div>
 </section>
@@ -1349,6 +1444,8 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
 <a class="btn btn--gold fab" id="fab" href="#rejoindre">Rejoindre le HES</a>
 <div class="toast" id="toast" role="status" aria-live="polite">Adresse copiée</div>
 
+<dialog class="reader" id="reader" aria-labelledby="reader-title"><div class="reader-in"><button class="reader-close" id="reader-close" aria-label="Fermer">×</button><div id="reader-body"></div></div></dialog>
+<script src="contenu.js"></script>
 <script>
 (function(){
   var d=document, $=function(s,c){return (c||d).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))};
@@ -1452,6 +1549,129 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(a).then(function(){say('Adresse copiée')},function(){say(a)})}
     else{var t=d.createElement('textarea');t.value=a;d.body.appendChild(t);t.select();try{d.execCommand('copy');say('Adresse copiée')}catch(e){say(a)}d.body.removeChild(t)}
   });
+
+
+  /* actualité et articles : lus dans contenu.js */
+  (function(){
+    var C=window.HES_CONTENT||{}, news=(C.actualites||[]).slice(), arts=(C.articles||[]).slice();
+    function el(tag,cls,txt){var e=d.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+    function fmt(a,b){
+      var o={day:'numeric',month:'long',year:'numeric'};
+      try{
+        if(!a)return '';
+        var da=new Date(a+'T12:00:00');
+        if(isNaN(da))return a;
+        if(b){var db=new Date(b+'T12:00:00');
+          if(da.getMonth()===db.getMonth()&&da.getFullYear()===db.getFullYear())
+            return da.getDate()+' au '+db.toLocaleDateString('fr-FR',o);
+          return da.toLocaleDateString('fr-FR',o)+' au '+db.toLocaleDateString('fr-FR',o)}
+        return da.toLocaleDateString('fr-FR',o)
+      }catch(e){return a}
+    }
+    function meta(it){
+      var p=[fmt(it.date,it.dateFin)];
+      if(it.lieu)p.push(it.lieu);
+      return p.filter(Boolean).join(' · ')
+    }
+    var reader=$('#reader'), rbody=$('#reader-body'), lastBtn=null;
+    function closeReader(){if(reader.open)reader.close()}
+    if(reader){
+      $('#reader-close').addEventListener('click',closeReader);
+      reader.addEventListener('click',function(e){if(e.target===reader)closeReader()});
+      reader.addEventListener('close',function(){d.body.classList.remove('noscroll');if(lastBtn)lastBtn.focus()});
+    }
+    function openReader(node,btn){
+      if(!reader||!reader.showModal)return;
+      lastBtn=btn; rbody.textContent=''; rbody.appendChild(node);
+      reader.showModal(); reader.scrollTop=0; d.body.classList.add('noscroll');
+    }
+    function paras(box,arr){(arr||[]).forEach(function(x){box.appendChild(el('p',null,x))})}
+
+    /* --- actualité --- */
+    news.sort(function(a,b){return (b.date||'')<(a.date||'')?-1:1});
+    var nl=$('#news-list');
+    if(!news.length){$('#news-empty').hidden=false}
+    news.forEach(function(it){
+      var b=el('button','nitem reveal in'); b.type='button';
+      var cov=el('div','ncover'), imgs=it.images||[];
+      cov.appendChild(el('div','nph',it.type||'HES'));
+      if(imgs.length){
+        var im=el('img'); im.src=imgs[0].src; im.alt=imgs[0].legende||it.titre; im.loading='lazy';
+        im.onerror=function(){im.remove()}; cov.appendChild(im);
+        if(imgs.length>1)cov.appendChild(el('span','ncount',imgs.length+' photos'));
+      }
+      b.appendChild(cov);
+      var body=el('div','nbody');
+      if(it.type)body.appendChild(el('span','ntag',it.type));
+      body.appendChild(el('h3',null,it.titre));
+      body.appendChild(el('span','nmeta',meta(it)));
+      if(it.resume)body.appendChild(el('p',null,it.resume));
+      body.appendChild(el('span','nmore','Voir le détail'));
+      b.appendChild(body);
+      b.addEventListener('click',function(){
+        var n=el('div');
+        if(it.type)n.appendChild(el('span','ntag',it.type));
+        var h=el('h3',null,it.titre); h.id='reader-title'; n.appendChild(h);
+        n.appendChild(el('div','nmeta',[meta(it),it.organisateur?('Organisé par '+it.organisateur):''].filter(Boolean).join(' · ')));
+        paras(n,it.texte||(it.resume?[it.resume]:[]));
+        if(imgs.length){
+          var g=el('div','gal');
+          imgs.forEach(function(x){
+            var f=el('figure'), i2=el('img'); i2.src=x.src; i2.alt=x.legende||it.titre; i2.loading='lazy';
+            i2.onerror=function(){f.remove()}; f.appendChild(i2);
+            if(x.legende)f.appendChild(el('figcaption',null,x.legende));
+            g.appendChild(f)
+          });
+          n.appendChild(g)
+        }
+        openReader(n,b)
+      });
+      nl.appendChild(b)
+    });
+
+    /* --- articles --- */
+    arts.sort(function(a,b){return (b.date||'')<(a.date||'')?-1:1});
+    var al=$('#art-list'), fl=$('#art-filters'), current='Toutes';
+    function drawArts(){
+      al.textContent='';
+      var shown=arts.filter(function(a){return current==='Toutes'||a.section===current});
+      $('#art-empty').hidden=arts.length>0;
+      shown.forEach(function(a){
+        var c=el('article','aitem reveal in');
+        if(a.section)c.appendChild(el('span','ntag',a.section));
+        c.appendChild(el('h3',null,a.titre));
+        var m=[fmt(a.date),a.auteur].filter(Boolean).join(' · ');
+        if(m)c.appendChild(el('span','nmeta',m));
+        if(a.resume)c.appendChild(el('p',null,a.resume));
+        if(a.corps&&a.corps.length){
+          var bt=el('button','alink','Lire l’article'); bt.type='button';
+          bt.addEventListener('click',function(){
+            var n=el('div'); if(a.section)n.appendChild(el('span','ntag',a.section));
+            var h=el('h3',null,a.titre); h.id='reader-title'; n.appendChild(h);
+            if(m)n.appendChild(el('div','nmeta',m));
+            paras(n,a.corps); openReader(n,bt)
+          });
+          c.appendChild(bt)
+        }else if(a.lien||a.pdf){
+          var l=el('a',null,a.pdf&&!a.lien?'Télécharger le PDF':'Lire l’article'); l.href=a.lien||a.pdf; l.target='_blank'; l.rel='noopener';
+          c.appendChild(l)
+        }else{c.appendChild(el('span','soon','Texte intégral à venir'))}
+        al.appendChild(c)
+      })
+    }
+    var secs=[]; arts.forEach(function(a){if(a.section&&secs.indexOf(a.section)<0)secs.push(a.section)});
+    if(secs.length>1){
+      fl.hidden=false;
+      ['Toutes'].concat(secs).forEach(function(s){
+        var b=el('button',null,s); b.type='button'; b.setAttribute('aria-pressed',s==='Toutes');
+        b.addEventListener('click',function(){
+          current=s; $$('button',fl).forEach(function(x){x.setAttribute('aria-pressed',x===b)}); drawArts()
+        });
+        fl.appendChild(b)
+      })
+    }
+    drawArts();
+  })();
 
   $('#yr').textContent='© '+new Date().getFullYear();
 })();
