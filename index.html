@@ -396,7 +396,7 @@ body.noscroll{overflow:hidden}
   .news{grid-template-columns:repeat(3,1fr)}
   .nav-desktop{gap:20px}
 }
-@media (min-width:720px) and (max-width:1279px){header .brand span{display:none}}
+@media (min-width:720px) and (max-width:1399px){header .brand span{display:none}}
 .nav-desktop a{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.nitem{transition:none}.nitem:hover{transform:none}}
 
@@ -425,6 +425,27 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
   .nw-hint{display:none}
   .nw-cta{max-width:1120px;margin:0 auto}
 }
+
+
+/* carrés à déployer */
+.tile{margin-top:28px}
+.mission.tile{margin-top:0}
+.tile>h2,.tile>h3{margin:0;font:inherit}
+.tile-btn{width:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px;min-height:190px;padding:26px 24px 22px;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:20px;text-align:left;cursor:pointer;color:var(--ink);font:inherit;transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease}
+.section--mist .tile-btn{background:var(--white)}
+.tile-btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,28,112,.14)}
+.tile-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.tile-t{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,6vw,2.1rem);line-height:1.15;color:var(--royal-night)}
+.tile-sub{font-family:var(--sans);font-size:1rem;font-weight:400;line-height:1.5;color:var(--ink-soft);max-width:34rem}
+.tile-cta{margin-top:auto;display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-size:.92rem;font-weight:700;color:var(--gold-deep)}
+.tile-cta .c-less{display:none}
+.tile.is-open>h2 .c-more,.tile.is-open>h3 .c-more{display:none}
+.tile.is-open>h2 .c-less,.tile.is-open>h3 .c-less{display:inline}
+.tile.is-open .tile-btn .chev::after{transform:rotate(0)}
+.tile-body{padding-top:28px}
+.mission .tile-body{padding-top:8px}
+@media (min-width:720px){.tile>h2,.tile>h3{max-width:520px}}
+@media (prefers-reduced-motion:reduce){.tile-btn{transition:none}.tile-btn:hover{transform:none}}
 
 /* ---------- grands écrans ---------- */
 @media (min-width:720px){
@@ -604,14 +625,16 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
           <li>Superbe-Conférences</li><li>Masterclass</li><li>Ateliers</li><li>Recherches et publications</li>
         </ul>
       </div>
-      <div class="mission reveal">
-        <h3>Notre mission</h3>
+      <div class="mission tile reveal">
+        <h3><button class="tile-btn" type="button" data-acc aria-expanded="false" aria-controls="t-mis"><span class="tile-t">Notre mission</span><span class="tile-sub">Notre raison d’être, en quatre engagements.</span><span class="tile-cta"><span class="c-more">Découvrir</span><span class="c-less">Réduire</span><span class="chev"></span></span></button></h3>
+        <div class="panel" id="t-mis"><div class="panel-in"><div class="tile-body">
         <ul>
           <li>Promouvoir l’excellence académique en sciences criminelles, juridiques, diplomatiques, sécuritaires et technologiques.</li>
           <li>Développer le leadership et les compétences de nos membres par la formation continue, le mentorat et l’accompagnement personnalisé.</li>
           <li>Produire de la réflexion stratégique et de la recherche appliquée sur les grands enjeux contemporains.</li>
           <li>Contribuer aux débats académiques, institutionnels et politiques relatifs à la sécurité, à la gouvernance, à la diplomatie et à l’innovation stratégique.</li>
         </ul>
+        </div></div></div>
       </div>
     </div>
   </div>
@@ -786,10 +809,11 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
 <section class="section section--mist" id="departements" aria-labelledby="h-dep">
   <div class="wrap">
     <hr class="rule">
-    <h2 id="h-dep" class="reveal">Directions et départements opérationnels</h2>
-    <p class="intro reveal">Ils assurent le fonctionnement, la visibilité et le développement du HES, en soutien direct aux activités scientifiques et institutionnelles.</p>
+    <div class="tile">
+      <h2 id="h-dep"><button class="tile-btn" type="button" data-acc aria-expanded="false" aria-controls="t-dep"><span class="tile-t">Directions et départements opérationnels</span><span class="tile-sub">Ils assurent le fonctionnement, la visibilité et le développement du HES, en soutien direct aux activités scientifiques et institutionnelles.</span><span class="tile-cta"><span class="c-more">Découvrir</span><span class="c-less">Réduire</span><span class="chev"></span></span></button></h2>
+      <div class="panel" id="t-dep"><div class="panel-in"><div class="tile-body">
     <div class="cards">
-      <article class="card card--lead reveal">
+      <article class="card card--lead">
         <div>
           <h3>DSARE</h3>
           <p class="sub">Direction Stratégique des Affaires et Relations Extérieures</p>
@@ -798,33 +822,35 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
         <dl class="team"><div><dt>Directeur Exécutif</dt><dd>ATSÉ Duval Trésor</dd></div><div><dt>Directeur adjoint</dt><dd>DIOMANDE Ben</dd></div><div><dt>Rattachement</dt><dd>Vice-Présidence</dd></div></dl>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <h3>ICom</h3>
         <p class="sub">Information et Communication</p>
         <p>Seul département habilité à diffuser la communication du HES : ligne éditoriale, charte graphique, LinkedIn, Facebook, TikTok et groupe général.</p>
         <dl class="team"><div><dt>Directeur</dt><dd>BAZIE Djedje</dd></div><div><dt>Directeur adjoint</dt><dd>DIGBEU Alex</dd></div></dl>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <h3>CHCI</h3>
         <p class="sub">Capital Humain et Cohésion Institutionnelle</p>
         <p>Accueil et accompagnement des membres, cohésion interne et vie de l’organisation.</p>
         <dl class="team"><div><dt>Directrice</dt><dd>KOUASSI Israel</dd></div><div><dt>Directrice adjointe</dt><dd>DJEDJESSE Esme</dd></div></dl>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <h3>PFR</h3>
         <p class="sub">Programmes, Formations et Recherches</p>
         <p>Organe d’exécution scientifique : il met en œuvre les programmes, les formations, les cycles de conférences et les travaux de recherche validés par le Directoire Scientifique.</p>
         <dl class="team"><div><dt>Directeur</dt><dd>DALLY Yannick</dd></div><div><dt>Directeur Adjoint</dt><dd>GOGOUA Yvon Kader</dd></div></dl>
       </article>
 
-      <article class="card reveal">
+      <article class="card">
         <h3>Protocole</h3>
         <p class="sub">Accueil, préséances et cérémonies</p>
         <p>Garant de l’image et de l’ordre protocolaire du HES lors de ses assemblées, colloques et événements, avec quatre pôles : accueil et placement, relations avec les personnalités, cérémonie, logistique de salle.</p>
         <dl class="team"><div><dt>Directeur du Protocole</dt><dd>YAO Emmanuel</dd></div></dl>
       </article>
+    </div>
+      </div></div></div>
     </div>
   </div>
 </section>
@@ -853,13 +879,16 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
 <section class="section section--mist" id="articles" aria-labelledby="h-art">
   <div class="wrap">
     <hr class="rule">
-    <h2 id="h-art" class="reveal">Articles et Réflexion stratégique</h2>
-    <p class="intro reveal">Analyses, notes et points de vue produits par les Sections du HES. Penser, comprendre, puis éclairer la décision.</p>
+    <div class="tile">
+      <h2 id="h-art"><button class="tile-btn" type="button" data-acc aria-expanded="false" aria-controls="t-art"><span class="tile-t">Articles et Réflexion stratégique</span><span class="tile-sub">Analyses, notes et points de vue produits par les Sections du HES. Penser, comprendre, puis éclairer la décision.</span><span class="tile-cta"><span class="c-more">Découvrir</span><span class="c-less">Réduire</span><span class="chev"></span></span></button></h2>
+      <div class="panel" id="t-art"><div class="panel-in"><div class="tile-body">
     <div class="filters" id="art-filters" role="group" aria-label="Filtrer les articles par section" hidden></div>
     <div class="arts" id="art-list"></div>
     <div class="empty" id="art-empty" hidden><b>Les premières publications arrivent.</b> Les analyses des Sections seront disponibles ici.</div>
-    <div class="sec-cta reveal">
+    <div class="sec-cta">
       <a class="btn btn--royal" href="mailto:hes.contacts@gmail.com?subject=Proposition%20d%E2%80%99article%20pour%20le%20HES">Proposer un article</a>
+    </div>
+      </div></div></div>
     </div>
   </div>
 </section>
@@ -911,16 +940,20 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
 <section class="section" id="valeurs" aria-labelledby="h-val">
   <div class="wrap">
     <hr class="rule">
-    <h2 id="h-val" class="reveal">Ce qui nous engage</h2>
-    <ul class="values reveal">
+    <div class="tile">
+      <h2 id="h-val"><button class="tile-btn" type="button" data-acc aria-expanded="false" aria-controls="t-val"><span class="tile-t">Ce qui nous engage</span><span class="tile-sub">Cinq valeurs guident chaque membre du HES.</span><span class="tile-cta"><span class="c-more">Découvrir</span><span class="c-less">Réduire</span><span class="chev"></span></span></button></h2>
+      <div class="panel" id="t-val"><div class="panel-in"><div class="tile-body">
+    <ul class="values">
       <li><h3>Intégrité</h3><p>Chaque membre agit avec honnêteté, responsabilité et cohérence, dans ses travaux comme dans ses engagements.</p></li>
       <li><h3>Humilité</h3><p>L’apprentissage et l’excellence supposent la capacité d’écouter, de reconnaître ce que l’on ne sait pas encore et de progresser continuellement.</p></li>
       <li><h3>Respect</h3><p>Des personnes, des différences, des responsabilités de chacun et du cadre institutionnel qui organise notre travail collectif.</p></li>
       <li><h3>Disponibilité</h3><p>La capacité à être présent et engagé, à la mesure des responsabilités que l’on accepte.</p></li>
       <li><h3>Discipline</h3><p>La condition du travail collectif, de la crédibilité de l’organisation et de la réalisation de ses ambitions.</p></li>
     </ul>
-    <div class="duty reveal">
+    <div class="duty">
       <p>Chaque membre agit en ambassadeur du HES. Il respecte la confidentialité des documents internes, la rigueur méthodologique et la probité dans l’usage des sources.</p>
+    </div>
+      </div></div></div>
     </div>
   </div>
 </section>
@@ -1510,12 +1543,19 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
 
   /* accordéons : pôles et structures de l’organigramme */
   function toggle(btn,force){
-    var item=btn.parentElement;
+    var item=btn.closest('.tile')||btn.parentElement;
     var open=typeof force==='boolean'?force:!item.classList.contains('is-open');
     item.classList.toggle('is-open',open);
     btn.setAttribute('aria-expanded',open);
   }
   $$('[data-acc]').forEach(function(b){b.addEventListener('click',function(){toggle(b)})});
+  d.addEventListener('click',function(e){
+    var l=e.target.closest&&e.target.closest('a[href^="#"]'); if(!l)return;
+    var id=l.getAttribute('href').slice(1);
+    if(['departements','articles','valeurs'].indexOf(id)<0)return;
+    var s=d.getElementById(id), b=s&&$('.tile-btn',s);
+    if(b&&b.getAttribute('aria-expanded')!=='true')toggle(b,true);
+  });
 
   /* le hub : un pôle mis en avant à la fois */
   var poles=[
