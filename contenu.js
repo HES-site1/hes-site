@@ -24,14 +24,14 @@ window.HES_CONTENT = {
       ]
     },
     {
-      titre: "Conférence nationale de la jeunesse : retour sur une rencontre d’envergure nationale",
+      titre: "Conférence nationale de la jeunesse : les jeunes au cœur du projet d’une grande Côte d’Ivoire",
       type: "Conférence",
       date: "2026-12-04",
-      lieu: "Université Félix Houphouët-Boigny, Abidjan",
+      lieu: "CAMPC, Université Félix Houphouët-Boigny, Abidjan",
       organisateur: "RJECI, avec le HES et l’ANJPP",
       resume: "Citoyenneté responsable, gouvernance sécuritaire, entrepreneuriat des jeunes et leadership générationnel : le HES a pris part à l’organisation de la Conférence nationale de la jeunesse.",
       texte: [
-        "Le vendredi 4 décembre 2026, le Hub d’Excellence Stratégique (HES), aux côtés du Rassemblement des Jeunes Élites de Côte d’Ivoire (RJECI) et de l’Association Nationale des Jeunes Porteurs de Projets (ANJPP), a pris part à l’organisation de la Conférence nationale de la jeunesse, tenue à l’Université Félix Houphouët-Boigny.",
+        "Le vendredi 4 décembre 2026, le Hub d’Excellence Stratégique (HES), aux côtés du Rassemblement des Jeunes Élites de Côte d’Ivoire (RJECI) et de l’Association Nationale des Jeunes Porteurs de Projets (ANJPP), a pris part à l’organisation de la Conférence nationale de la jeunesse, tenue au CAMPC, au sein de l’Université Félix Houphouët-Boigny.",
         "Placée sous le thème « Citoyenneté responsable, gouvernance sécuritaire, entrepreneuriat des jeunes et leadership générationnel : les jeunes au cœur du projet d’une grande Côte d’Ivoire », cette rencontre a réuni des acteurs issus de différents domaines autour des enjeux liés à la participation de la jeunesse au développement national.",
         "Quatre axes majeurs ont structuré les panels :",
         "• Leadership générationnel et citoyenneté responsable : bâtir une jeunesse consciente, engagée et actrice du développement national.",
@@ -47,9 +47,9 @@ window.HES_CONTENT = {
         { label: "Voir la publication Facebook", url: "https://www.facebook.com/share/p/19xs9ZMJj4/" }
       ],
       images: [
-        { src: "images/conference-jeunesse-1.jpg", legende: "Photo de famille des participants devant la Direction Générale" },
-        { src: "images/conference-jeunesse-2.jpg", legende: "Intervention d’un orateur lors de la conférence" },
-        { src: "images/conference-jeunesse-3.jpg", legende: "Intervention d’un orateur lors de la conférence" }
+        { src: "images/conference-jeunesse-1.jpg", legende: "Photo de famille des participants devant la Direction Générale du CAMPC" },
+        { src: "images/conference-jeunesse-2.jpg", legende: "Dr KAMA Tapé Bérenger, expert international en sécurité et défense, premier orateur" },
+        { src: "images/conference-jeunesse-3.jpg", legende: "Siendou OUATTARA, Président du Hub d’Excellence Stratégique, deuxième intervenant" }
       ]
     }
   ],
