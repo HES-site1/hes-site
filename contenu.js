@@ -34,6 +34,32 @@ window.HES_CONTENT = {
       ]
     },
     {
+      titre: "Quand la mer devient un enjeu de sécurité",
+      type: "Conférence",
+      date: "2026-10-03",
+      organisateur: "HES",
+      resume: "Conférence stratégique sur « La Marine ivoirienne à l’épreuve de la criminalité transfrontalière », avec la Marine nationale.",
+      texte: [
+        "La sécurité d’un État va au-delà de ses frontières terrestres.",
+        "Le samedi 3 octobre 2026, le Hub d’Excellence Stratégique (HES) a organisé une conférence stratégique consacrée à un enjeu majeur : la criminalité transfrontalière maritime.",
+        "Autour du thème « La Marine ivoirienne à l’épreuve de la criminalité transfrontalière », les échanges ont permis de mieux comprendre les réalités auxquelles sont confrontées les forces maritimes : trafics, circulation illicite, réseaux criminels transnationaux et nouvelles menaces en mer.",
+        "Face à des menaces qui dépassent les frontières, une question s’impose : comment mieux anticiper, comprendre et répondre aux enjeux de sécurité maritime ?",
+        "À travers ce type de rencontre, le HES entend créer un espace de dialogue entre connaissances, expériences de terrain et réflexion stratégique, tout en donnant aux jeunes l’occasion de mieux comprendre les enjeux qui façonnent la sécurité de demain.",
+        "Un grand merci à la Marine nationale pour sa disponibilité, ainsi que pour la qualité des échanges et le partage d’expérience qui ont contribué à enrichir cette réflexion stratégique.",
+        "Et parce que les réponses de demain se construisent aussi par la connaissance d’aujourd’hui, le HES poursuit sa mission : former, réfléchir, comprendre et nourrir la réflexion sur les enjeux de demain."
+      ],
+      liens: [
+        { label: "Voir la publication LinkedIn", url: "https://www.linkedin.com/feed/update/urn:li:activity:7512227368007024640" },
+        { label: "Voir la publication Facebook", url: "https://www.facebook.com/share/p/1CsWfnsFat/" }
+      ],
+      images: [
+        { src: "images/marine-1.jpg", legende: "Remise d’une attestation de reconnaissance du HES au CF Sanogo Choillo, de la Marine nationale" },
+        { src: "images/marine-2.jpg", legende: "Intervention de la Marine nationale devant les participants" },
+        { src: "images/marine-3.jpg", legende: "Présentation sur l’espace maritime ivoirien" },
+        { src: "images/marine-4.jpg", legende: "Les participants suivent la conférence" }
+      ]
+    },
+    {
       titre: "Conférence nationale de la jeunesse : les jeunes au cœur du projet de la grande Côte d’Ivoire",
       type: "Conférence",
       date: "2026-12-04",
