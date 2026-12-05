@@ -377,7 +377,7 @@ h2{font-size:clamp(2rem,7.4vw,3.3rem);color:var(--royal-night)}
 dialog.reader{border:0;padding:0;width:min(760px,100%);max-width:100%;max-height:100dvh;height:auto;border-radius:20px;background:var(--white);color:var(--ink);overflow:auto}
 dialog.reader::backdrop{background:rgba(7,20,82,.78)}
 .reader-in{padding:28px 22px 36px}
-.reader-close{position:sticky;top:0;float:right;margin:-8px -6px 0 0;width:44px;height:44px;border-radius:50%;border:0;background:var(--royal-night);color:var(--white);font-size:1.4rem;cursor:pointer;z-index:2}
+.reader-close{display:flex;align-items:center;justify-content:center;padding:0;line-height:1;position:sticky;top:0;float:right;margin:-8px -6px 0 0;width:44px;height:44px;border-radius:50%;border:0;background:var(--royal-night);color:var(--white);font-size:1.4rem;cursor:pointer;z-index:2}
 .reader h3{font-size:clamp(1.6rem,6vw,2.2rem);color:var(--royal-night);margin:8px 0 6px;line-height:1.15}
 .reader .nmeta{margin-bottom:14px}
 .reader p{margin:0 0 14px}
@@ -399,6 +399,32 @@ body.noscroll{overflow:hidden}
 @media (min-width:720px) and (max-width:1279px){header .brand span{display:none}}
 .nav-desktop a{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.nitem{transition:none}.nitem:hover{transform:none}}
+
+
+/* fenêtre d’actualité et lecture en Arial */
+.news-teaser{margin-top:36px;display:grid;gap:20px;background:linear-gradient(135deg,var(--royal-night),var(--royal));border-radius:22px;padding:22px;color:var(--white)}
+.nt-thumbs{display:flex;gap:10px}
+.nt-thumbs:empty{display:none}
+.nt-thumbs img{flex:1;min-width:0;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.nt-body p{margin:0 0 14px;color:rgba(255,255,255,.88)}
+dialog.newswin{border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--mist);color:var(--ink);overflow:auto}
+.nw-head{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px var(--pad);background:var(--royal-night)}
+.nw-head h2{font-size:clamp(1.3rem,5vw,1.9rem);color:var(--white)}
+.reader-close.nw-close{position:static;float:none;margin:0;flex:none;background:var(--gold);color:var(--royal-night)}
+.nw-hint{margin:16px var(--pad) 0;font-size:.88rem;font-weight:600;color:var(--gold-deep)}
+.newswin .news{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:16px var(--pad) 26px;margin:0;-webkit-overflow-scrolling:touch}
+.newswin .nitem{flex:0 0 min(84vw,380px);scroll-snap-align:center}
+.newswin .empty{margin:24px var(--pad)}
+.nw-cta{padding:0 var(--pad) 40px;margin-top:0}
+dialog.reader,dialog.reader *{font-family:Arial,Helvetica,sans-serif}
+dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
+@media (min-width:720px){.news-teaser{grid-template-columns:1.2fr 1fr;align-items:center;padding:28px}}
+@media (min-width:1000px){
+  .newswin .news{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;max-width:1120px;margin:0 auto;padding:28px var(--pad)}
+  .newswin .nitem{flex:none}
+  .nw-hint{display:none}
+  .nw-cta{max-width:1120px;margin:0 auto}
+}
 
 /* ---------- grands écrans ---------- */
 @media (min-width:720px){
@@ -601,7 +627,7 @@ body.noscroll{overflow:hidden}
     <div class="ds reveal">
       <h3>Directoire Scientifique</h3>
       <dl>
-        <div><dt>Directeur Scientifique</dt><dd>KOUADIO Ephraim</dd></div>
+        <div><dt>Directeur Scientifique</dt><dd>ETIEN KADIO Paul Ephraïm</dd></div>
         <div><dt>Adjoint au Directeur Scientifique</dt><dd>GBOTTA Joël</dd></div>
         <div><dt>Conseiller Principal</dt><dd>DIOMANDE Souleymane</dd></div>
       </dl>
@@ -691,7 +717,7 @@ body.noscroll{overflow:hidden}
       <article class="node node--side" data-a="cabp">
         <button class="node-btn" data-acc aria-expanded="false" aria-controls="o-cabp"><span><span class="node-title">Cabinet du Président</span></span><span class="chev"></span></button>
         <div class="panel" id="o-cabp"><div class="panel-in"><div>
-          <dl class="team"><div><dt>Directrice du cabinet</dt><dd>KONE Mouna</dd></div><div><dt>Cheffe de cabinet</dt><dd>N’GUESSAN Marie Grace</dd></div></dl>
+          <dl class="team"><div><dt>Directrice du cabinet</dt><dd>KONE Mouna</dd></div><div><dt>Chef de cabinet</dt><dd>TRAORE Adama</dd></div><div><dt>Conseillère spéciale du Président</dt><dd>N’GUESSAN Marie Grace</dd></div></dl>
         </div></div></div>
       </article>
 
@@ -722,7 +748,7 @@ body.noscroll{overflow:hidden}
         <button class="node-btn" data-acc aria-expanded="false" aria-controls="o-dsa"><span><span class="node-title">DSARE</span><br><span class="role">Rattachée à la Vice-Présidence</span></span><span class="chev"></span></button>
         <div class="panel" id="o-dsa"><div class="panel-in"><div>
           <p class="role">Direction Stratégique des Affaires et Relations Extérieures.</p>
-          <dl class="team"><div><dt>Directeur Exécutif</dt><dd>ATSÉ Duval Trésor</dd></div></dl>
+          <dl class="team"><div><dt>Directeur Exécutif</dt><dd>ATSÉ Duval Trésor</dd></div><div><dt>Directeur adjoint</dt><dd>DIOMANDE Ben</dd></div></dl>
           <a class="link-more" href="#departements">Voir la direction</a>
         </div></div></div>
       </article>
@@ -740,7 +766,7 @@ body.noscroll{overflow:hidden}
           <div class="node-head">
             <h3 class="node-title">Directoire Scientifique</h3>
             <p class="role">Cinq sections scientifiques</p>
-            <p class="who">KOUADIO Ephraim, Directeur Scientifique</p>
+            <p class="who">ETIEN KADIO Paul Ephraïm, Directeur Scientifique</p>
             <a class="link-more" href="#poles">Voir les sections</a>
           </div>
         </article>
@@ -769,14 +795,14 @@ body.noscroll{overflow:hidden}
           <p class="sub">Direction Stratégique des Affaires et Relations Extérieures</p>
           <p>La voix diplomatique et partenariale du HES. Elle représente l’organisation auprès des ministères, administrations, universités, entreprises et ONG, encadre les conventions avant signature et suit chaque partenariat, de l’insertion professionnelle des membres au montage de projets.</p>
         </div>
-        <dl class="team"><div><dt>Directeur Exécutif</dt><dd>ATSÉ Duval Trésor</dd></div><div><dt>Rattachement</dt><dd>Vice-Présidence</dd></div></dl>
+        <dl class="team"><div><dt>Directeur Exécutif</dt><dd>ATSÉ Duval Trésor</dd></div><div><dt>Directeur adjoint</dt><dd>DIOMANDE Ben</dd></div><div><dt>Rattachement</dt><dd>Vice-Présidence</dd></div></dl>
       </article>
 
       <article class="card reveal">
         <h3>ICom</h3>
         <p class="sub">Information et Communication</p>
         <p>Seul département habilité à diffuser la communication du HES : ligne éditoriale, charte graphique, LinkedIn, Facebook, TikTok et groupe général.</p>
-        <dl class="team"><div><dt>Directeur</dt><dd>BAZIE Djedje</dd></div></dl>
+        <dl class="team"><div><dt>Directeur</dt><dd>BAZIE Djedje</dd></div><div><dt>Directeur adjoint</dt><dd>DIGBEU Alex</dd></div></dl>
       </article>
 
       <article class="card reveal">
@@ -809,10 +835,15 @@ body.noscroll{overflow:hidden}
     <hr class="rule">
     <h2 id="h-act" class="reveal">Actualité du HES</h2>
     <p class="intro reveal">Masterclass, conférences, partenariats : les activités que le HES a organisées ou auxquelles il a pris part, en images.</p>
-    <div class="news" id="news-list"></div>
-    <div class="empty" id="news-empty" hidden><b>Les premières activités arrivent.</b> Suivez le HES sur ses réseaux pour ne rien manquer.</div>
+    <div class="news-teaser reveal">
+      <div class="nt-thumbs" id="nt-thumbs" aria-hidden="true"></div>
+      <div class="nt-body">
+        <p id="nt-count">Découvrez nos dernières activités.</p>
+        <button class="btn btn--gold" id="news-open" type="button">Ouvrir l’actualité du HES</button>
+      </div>
+    </div>
     <div class="sec-cta reveal">
-      <a class="btn btn--gold" href="https://whatsapp.com/channel/0029VbAoaUOCsU9XOo5Db51G" target="_blank" rel="noopener">Suivre la chaîne WhatsApp</a>
+      <a class="btn btn--ghost" href="https://whatsapp.com/channel/0029VbAoaUOCsU9XOo5Db51G" target="_blank" rel="noopener">Suivre la chaîne WhatsApp</a>
       <a class="btn btn--ghost" href="https://www.linkedin.com/company/hub-dexcellence-strategique/" target="_blank" rel="noopener">Le HES sur LinkedIn</a>
     </div>
   </div>
@@ -1444,6 +1475,16 @@ body.noscroll{overflow:hidden}
 <a class="btn btn--gold fab" id="fab" href="#rejoindre">Rejoindre le HES</a>
 <div class="toast" id="toast" role="status" aria-live="polite">Adresse copiée</div>
 
+<dialog class="newswin" id="newswin" aria-labelledby="nw-title">
+  <div class="nw-head"><h2 id="nw-title">Actualité du HES</h2><button class="reader-close nw-close" id="nw-close" type="button" aria-label="Fermer la fenêtre">×</button></div>
+  <p class="nw-hint">Faites glisser pour parcourir les activités →</p>
+  <div class="news" id="news-list"></div>
+  <div class="empty" id="news-empty" hidden><b>Les premières activités arrivent.</b> Suivez le HES sur ses réseaux pour ne rien manquer.</div>
+  <div class="sec-cta nw-cta">
+    <a class="btn btn--gold" href="https://whatsapp.com/channel/0029VbAoaUOCsU9XOo5Db51G" target="_blank" rel="noopener">Suivre la chaîne WhatsApp</a>
+    <a class="btn btn--ghost" href="https://www.linkedin.com/company/hub-dexcellence-strategique/" target="_blank" rel="noopener">Le HES sur LinkedIn</a>
+  </div>
+</dialog>
 <dialog class="reader" id="reader" aria-labelledby="reader-title"><div class="reader-in"><button class="reader-close" id="reader-close" aria-label="Fermer">×</button><div id="reader-body"></div></div></dialog>
 <script src="contenu.js"></script>
 <script>
@@ -1574,11 +1615,23 @@ body.noscroll{overflow:hidden}
       return p.filter(Boolean).join(' · ')
     }
     var reader=$('#reader'), rbody=$('#reader-body'), lastBtn=null;
+    var nw=$('#newswin'), nOpen=$('#news-open');
+    function openNews(from){
+      if(!nw||!nw.showModal)return;
+      if(typeof setMenu==='function')setMenu(false);
+      nw.showModal(); nw.scrollTop=0; d.body.classList.add('noscroll'); nw.__from=from||nOpen;
+    }
+    if(nw){
+      $('#nw-close').addEventListener('click',function(){nw.close()});
+      nw.addEventListener('close',function(){d.body.classList.remove('noscroll');if(nw.__from&&nw.__from.focus)nw.__from.focus()});
+      if(nOpen)nOpen.addEventListener('click',function(){openNews(nOpen)});
+      $$('a[href="#actualites"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openNews(a)})});
+    }
     function closeReader(){if(reader.open)reader.close()}
     if(reader){
       $('#reader-close').addEventListener('click',closeReader);
       reader.addEventListener('click',function(e){if(e.target===reader)closeReader()});
-      reader.addEventListener('close',function(){d.body.classList.remove('noscroll');if(lastBtn)lastBtn.focus()});
+      reader.addEventListener('close',function(){if(!(nw&&nw.open))d.body.classList.remove('noscroll');if(lastBtn)lastBtn.focus()});
     }
     function openReader(node,btn){
       if(!reader||!reader.showModal)return;
@@ -1590,6 +1643,10 @@ body.noscroll{overflow:hidden}
     /* --- actualité --- */
     news.sort(function(a,b){return (b.date||'')<(a.date||'')?-1:1});
     var nl=$('#news-list');
+    var th=$('#nt-thumbs'), ct=$('#nt-count');
+    if(ct&&news.length)ct.textContent=news.length+(news.length>1?' activités à découvrir : conférences, partenariats, rencontres.':' activité à découvrir.');
+    if(th){news.filter(function(x){return x.images&&x.images.length}).slice(0,3).forEach(function(x){
+      var im=el('img'); im.src=x.images[0].src; im.alt=''; im.loading='lazy'; im.onerror=function(){im.remove()}; th.appendChild(im)})}
     if(!news.length){$('#news-empty').hidden=false}
     news.forEach(function(it){
       var b=el('button','nitem reveal in'); b.type='button';
