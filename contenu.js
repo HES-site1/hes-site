@@ -9,18 +9,28 @@ window.HES_CONTENT = {
 
   actualites: [
     {
-      titre: "Rencontres ADESTIV 2026",
+      titre: "Rencontres ADESTIV 2026 : le HES renforce sa présence auprès des acteurs économiques et institutionnels",
       type: "Partenariat",
       date: "2026-10-10",
       lieu: "Abidjan",
       organisateur: "RIDD (Réseau Ivoirien des Diplômés de la Diaspora)",
-      resume: "Le HES a pris part, comme organisation partenaire, aux Rencontres ADESTIV 2026, entre la diaspora et les territoires.",
+      resume: "Partenaire stratégique chargé de la communication et de la mobilisation, le HES a pris part à la 9e édition des Rencontres ADESTIV, qui a réuni plus de 230 participants.",
       texte: [
-        "Le 10 octobre 2026, à Abidjan, le HES a pris part aux Rencontres ADESTIV 2026, organisées par le Réseau Ivoirien des Diplômés de la Diaspora (RIDD), en tant qu’organisation partenaire, avec sa Section Relations internationales et Diplomatie.",
-        "Entre 230 et 250 participants ont suivi cette rencontre, ouverte par le Directeur Général des Ivoiriens de l’extérieur. Dix membres du HES étaient mobilisés le jour J, et le Président du HES est allé à la rencontre des partenaires du RIDD pour présenter l’organisation."
+        "Le samedi 10 octobre 2026, le Hub d’Excellence Stratégique (HES) a pris part à la 9e édition des Rencontres ADESTIV, organisée à Abidjan par le Réseau Ivoirien des Diplômés de la Diaspora (RIDD).",
+        "La délégation du HES était composée du Président, de la Cheffe de Cabinet du Vice-Président, du Chef de la Section Intelligence Économique, Financière et Gouvernance, ainsi que de la Secrétaire adjointe auprès du Département de la Communication.",
+        "En qualité de partenaire stratégique, chargé de la communication et de la mobilisation, le HES a contribué à cette édition qui a réuni plus de 230 participants autour des enjeux économiques et des relations entre les acteurs de différents horizons.",
+        "Cette participation a également permis au Hub de présenter ses missions à plusieurs partenaires présents et d’engager des échanges avec des acteurs économiques et professionnels. Ces démarches constituent des pistes de réflexion dont les suites éventuelles seront appréciées en fonction de leur évolution.",
+        "Le HES remercie le RIDD pour sa confiance ainsi que l’ensemble des équipes mobilisées pour la réussite de cette rencontre."
+      ],
+      liens: [
+        { label: "Voir la publication LinkedIn", url: "https://www.linkedin.com/feed/update/urn:li:activity:7516065392507633664" },
+        { label: "Voir la publication Facebook", url: "https://www.facebook.com/share/p/1WeLHKENWq/" }
       ],
       images: [
-        // { src: "images/adestiv-1.jpg", legende: "Légende de la photo" }
+        { src: "images/adestiv-1.jpg", legende: "Cérémonie d’ouverture des Rencontres ADESTIV : coupure du ruban" },
+        { src: "images/adestiv-2.jpg", legende: "Membres du HES lors des Rencontres ADESTIV" },
+        { src: "images/adestiv-3.jpg", legende: "Échanges avec les partenaires, au stand de WIDU Africa" },
+        { src: "images/adestiv-4.jpg", legende: "Poignée de main lors des Rencontres ADESTIV" }
       ]
     },
     {
