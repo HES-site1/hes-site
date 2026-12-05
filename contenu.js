@@ -24,17 +24,33 @@ window.HES_CONTENT = {
       ]
     },
     {
-      titre: "Conférence nationale de la jeunesse",
+      titre: "Conférence nationale de la jeunesse : retour sur une rencontre d’envergure nationale",
       type: "Conférence",
       date: "2026-12-04",
-      lieu: "Abidjan",
+      lieu: "Université Félix Houphouët-Boigny, Abidjan",
       organisateur: "RJECI, avec le HES et l’ANJPP",
-      resume: "Citoyenneté responsable, gouvernance sécuritaire et leadership générationnel : le HES co-organisateur associé de la conférence.",
+      resume: "Citoyenneté responsable, gouvernance sécuritaire, entrepreneuriat des jeunes et leadership générationnel : le HES a pris part à l’organisation de la Conférence nationale de la jeunesse.",
       texte: [
-        "Le 4 décembre 2026, à Abidjan, le Rassemblement des Jeunes Élites de Côte d’Ivoire (RJECI) a organisé la Conférence nationale de la jeunesse, avec le HES comme partenaire et co-organisateur associé.",
-        "Le HES y a porté le sous-thème « Gouvernance sécuritaire : les jeunes au cœur du projet de la Grande Côte d’Ivoire »."
+        "Le vendredi 4 décembre 2026, le Hub d’Excellence Stratégique (HES), aux côtés du Rassemblement des Jeunes Élites de Côte d’Ivoire (RJECI) et de l’Association Nationale des Jeunes Porteurs de Projets (ANJPP), a pris part à l’organisation de la Conférence nationale de la jeunesse, tenue à l’Université Félix Houphouët-Boigny.",
+        "Placée sous le thème « Citoyenneté responsable, gouvernance sécuritaire, entrepreneuriat des jeunes et leadership générationnel : les jeunes au cœur du projet d’une grande Côte d’Ivoire », cette rencontre a réuni des acteurs issus de différents domaines autour des enjeux liés à la participation de la jeunesse au développement national.",
+        "Quatre axes majeurs ont structuré les panels :",
+        "• Leadership générationnel et citoyenneté responsable : bâtir une jeunesse consciente, engagée et actrice du développement national.",
+        "• Gouvernance sécuritaire et stabilité nationale : promouvoir la jeunesse comme vecteur de paix.",
+        "• Leadership féminin et participation des jeunes femmes à la transformation nationale : valoriser le potentiel et la force des femmes dans la construction d’une grande Côte d’Ivoire.",
+        "• Entrepreneuriat des jeunes : un levier d’innovation, de création de richesses et de développement national.",
+        "La diversité des profils des intervenants a fait de cette rencontre un espace de dialogue entre expériences, expertises et perspectives autour des défis auxquels la jeunesse ivoirienne est confrontée.",
+        "Le HES remercie les organisations partenaires, le parrain de la conférence, M. N’Guettia Kouassi Ange, Président-Directeur Général de Zara Groupe, les intervenants, ainsi que l’ensemble des participants et des personnes mobilisées pour la réussite de cette initiative.",
+        "À travers cette collaboration, le HES réaffirme son engagement en faveur de la réflexion stratégique, de la promotion du leadership et de l’implication des jeunes dans les dynamiques de transformation nationale."
       ],
-      images: []
+      liens: [
+        { label: "Voir la publication LinkedIn", url: "https://www.linkedin.com/feed/update/urn:li:activity:7534741709684092928" },
+        { label: "Voir la publication Facebook", url: "https://www.facebook.com/share/p/19xs9ZMJj4/" }
+      ],
+      images: [
+        { src: "images/conference-jeunesse-1.jpg", legende: "Photo de famille des participants devant la Direction Générale" },
+        { src: "images/conference-jeunesse-2.jpg", legende: "Intervention d’un orateur lors de la conférence" },
+        { src: "images/conference-jeunesse-3.jpg", legende: "Intervention d’un orateur lors de la conférence" }
+      ]
     }
   ],
 
