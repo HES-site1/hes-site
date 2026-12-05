@@ -24,7 +24,7 @@ window.HES_CONTENT = {
       ]
     },
     {
-      titre: "Conférence nationale de la jeunesse : les jeunes au cœur du projet d’une grande Côte d’Ivoire",
+      titre: "Conférence nationale de la jeunesse : les jeunes au cœur du projet de la grande Côte d’Ivoire",
       type: "Conférence",
       date: "2026-12-04",
       lieu: "CAMPC, Université Félix Houphouët-Boigny, Abidjan",
@@ -48,8 +48,8 @@ window.HES_CONTENT = {
       ],
       images: [
         { src: "images/conference-jeunesse-1.jpg", legende: "Photo de famille des participants devant la Direction Générale du CAMPC" },
-        { src: "images/conference-jeunesse-2.jpg", legende: "Dr KAMA Tapé Bérenger, expert international en sécurité et défense, premier orateur" },
-        { src: "images/conference-jeunesse-3.jpg", legende: "Siendou OUATTARA, Président du Hub d’Excellence Stratégique, deuxième intervenant" }
+        { src: "images/conference-jeunesse-2.jpg", legende: "Dr KAMA Tapé Bérenger, expert international en sécurité et défense" },
+        { src: "images/conference-jeunesse-3.jpg", legende: "Siendou OUATTARA, Président du Hub d’Excellence Stratégique" }
       ]
     }
   ],
