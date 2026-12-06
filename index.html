@@ -1758,7 +1758,7 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
           });
           c.appendChild(bt)
         }else if(a.lien||a.pdf){
-          var l=el('a',null,a.pdf&&!a.lien?'Télécharger le PDF':'Lire l’article'); l.href=a.lien||a.pdf; l.target='_blank'; l.rel='noopener';
+          var l=el('a',null,a.pdf&&!a.lien?'Lire la note (PDF)':'Lire l’article'); l.href=a.lien||a.pdf; l.target='_blank'; l.rel='noopener';
           c.appendChild(l)
         }else{c.appendChild(el('span','soon','Texte intégral à venir'))}
         al.appendChild(c)

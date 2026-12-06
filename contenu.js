@@ -92,13 +92,12 @@ window.HES_CONTENT = {
 
   articles: [
     {
-      titre: "Côte d’Ivoire : après la sortie de la liste grise du GAFI, les vulnérabilités que l’État doit encore maîtriser",
+      titre: "Sortie de la Côte d’Ivoire de la liste grise du GAFI : portée économique réelle, zones de fragilité et conditions de pérennité",
       section: "Intelligence Économique, Financière et Gouvernance",
-      date: "2026-11-03",
-      resume: "Sortir de la liste grise, c’est répondre à des critères techniques. Cela ne fait pas disparaître le risque : l’analyse distingue conformité technique et efficacité opérationnelle, et identifie les angles morts à surveiller.",
-      // lien: "https://www.linkedin.com/...",   ← à ajouter quand l’article est publié
-      // pdf: "articles/liste-grise-gafi.pdf",
-      // corps: ["Premier paragraphe...", "Deuxième paragraphe..."]
+      date: "2026-11-13",
+      auteur: "Note stratégique du PIEFG",
+      resume: "Au lendemain du retrait de la Côte d’Ivoire de la liste grise du GAFI, le 30 octobre 2026, la Section mesure ce que cette décision change pour les entreprises, les banques et les investisseurs. Elle identifie les zones de fragilité (immobilier, véhicules de luxe, Mobile Money, placements en ligne sans cadre légal), décrit trois risques de rechute et propose cinq chantiers opérationnels, dont un baromètre semestriel de crédibilité financière.",
+      pdf: "articles/note-strategique-piefg-liste-grise-gafi.pdf"
     }
   ]
 };
