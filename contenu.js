@@ -98,6 +98,14 @@ window.HES_CONTENT = {
       auteur: "Note stratégique du PIEFG",
       resume: "Au lendemain du retrait de la Côte d’Ivoire de la liste grise du GAFI, le 30 octobre 2026, la Section mesure ce que cette décision change pour les entreprises, les banques et les investisseurs. Elle identifie les zones de fragilité (immobilier, véhicules de luxe, Mobile Money, placements en ligne sans cadre légal), décrit trois risques de rechute et propose cinq chantiers opérationnels, dont un baromètre semestriel de crédibilité financière.",
       pdf: "articles/note-strategique-piefg-liste-grise-gafi.pdf"
+    },
+    {
+      titre: "Reprise du dialogue CEDEAO–AES : quels enjeux pour la Côte d’Ivoire et l’Afrique de l’Ouest ?",
+      section: "Relations internationales et Diplomatie",
+      date: "2026-12-06",
+      auteur: "Analyse géopolitique de la Section Relations internationales et Diplomatie",
+      resume: "Le 17 octobre 2026 à Dakar, la CEDEAO et la Confédération des États du Sahel (AES) ont rouvert le dialogue pour la première fois depuis le retrait des trois États, sans signer d’accord. La Section analyse la portée réelle de cette étape et ses effets pour la Côte d’Ivoire : sécurité du Nord, corridors commerciaux, circulation des personnes. Elle présente trois scénarios à moyen terme et cinq recommandations, dont la poursuite des canaux bilatéraux et une veille jusqu’au sommet de la CEDEAO à Abuja en décembre 2026.",
+      pdf: "articles/analyse-geopolitique-cedeao-aes-dialogue-dakar.pdf"
     }
   ]
 };
