@@ -413,6 +413,9 @@ dialog.newswin{border:0;padding:0;width:100%;height:100%;max-width:none;max-heig
 .newswin .nitem{flex:0 0 min(84vw,380px);scroll-snap-align:center}
 .newswin .empty{margin:24px var(--pad)}
 .nw-cta{padding:0 var(--pad) 40px;margin-top:0}
+.artwin .filters,.artwin .arts{margin-left:var(--pad);margin-right:var(--pad)}
+.artwin .filters{margin-top:20px}
+@media (min-width:1000px){.artwin .filters,.artwin .arts{max-width:1120px;margin-left:auto;margin-right:auto;padding:0 var(--pad)}.artwin .arts{grid-template-columns:repeat(2,1fr)}}
 dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
 @media (min-width:720px){.news-teaser{grid-template-columns:1.2fr 1fr;align-items:center;padding:28px}}
 @media (min-width:1000px){
@@ -879,16 +882,16 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
 <section class="section section--mist" id="articles" aria-labelledby="h-art">
   <div class="wrap">
     <hr class="rule">
-    <div class="tile">
-      <h2 id="h-art"><button class="tile-btn" type="button" data-acc aria-expanded="false" aria-controls="t-art"><span class="tile-t">Articles et Réflexion stratégique</span><span class="tile-sub">Analyses, notes et points de vue produits par les Sections du HES. Penser, comprendre, puis éclairer la décision.</span><span class="tile-cta"><span class="c-more">Découvrir</span><span class="c-less">Réduire</span><span class="chev"></span></span></button></h2>
-      <div class="panel" id="t-art"><div class="panel-in"><div class="tile-body">
-    <div class="filters" id="art-filters" role="group" aria-label="Filtrer les articles par section" hidden></div>
-    <div class="arts" id="art-list"></div>
-    <div class="empty" id="art-empty" hidden><b>Les premières publications arrivent.</b> Les analyses des Sections seront disponibles ici.</div>
-    <div class="sec-cta">
-      <a class="btn btn--royal" href="mailto:hes.contacts@gmail.com?subject=Proposition%20d%E2%80%99article%20pour%20le%20HES">Proposer un article</a>
+    <h2 id="h-art" class="reveal">Articles et Réflexion stratégique</h2>
+    <p class="intro reveal">Analyses, notes et points de vue produits par les Sections du HES.</p>
+    <div class="news-teaser reveal">
+      <div class="nt-body">
+        <p id="at-count">Découvrez nos dernières analyses.</p>
+        <button class="btn btn--gold" id="art-open" type="button">Ouvrir les articles du HES</button>
+      </div>
     </div>
-      </div></div></div>
+    <div class="sec-cta reveal">
+      <a class="btn btn--ghost" href="mailto:hes.contacts@gmail.com?subject=Proposition%20d%E2%80%99article%20pour%20le%20HES">Proposer un article</a>
     </div>
   </div>
 </section>
@@ -1521,6 +1524,15 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
     <a class="btn btn--ghost" href="https://www.linkedin.com/company/hub-dexcellence-strategique/" target="_blank" rel="noopener">Le HES sur LinkedIn</a>
   </div>
 </dialog>
+<dialog class="newswin artwin" id="artwin" aria-labelledby="aw-title">
+  <div class="nw-head"><h2 id="aw-title">Articles et Réflexion stratégique</h2><button class="reader-close nw-close" id="aw-close" type="button" aria-label="Fermer la fenêtre">×</button></div>
+  <div class="filters" id="art-filters" role="group" aria-label="Filtrer les articles par section" hidden></div>
+  <div class="arts" id="art-list"></div>
+  <div class="empty" id="art-empty" hidden><b>Les premières publications arrivent.</b> Les analyses des Sections seront disponibles ici.</div>
+  <div class="sec-cta nw-cta">
+    <a class="btn btn--gold" href="mailto:hes.contacts@gmail.com?subject=Proposition%20d%E2%80%99article%20pour%20le%20HES">Proposer un article</a>
+  </div>
+</dialog>
 <dialog class="reader" id="reader" aria-labelledby="reader-title"><div class="reader-in"><button class="reader-close" id="reader-close" aria-label="Fermer">×</button><div id="reader-body"></div></div></dialog>
 <script src="contenu.js"></script>
 <script>
@@ -1555,7 +1567,7 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
   d.addEventListener('click',function(e){
     var l=e.target.closest&&e.target.closest('a[href^="#"]'); if(!l)return;
     var id=l.getAttribute('href').slice(1);
-    if(['departements','articles','valeurs','textes'].indexOf(id)<0)return;
+    if(['departements','valeurs','textes'].indexOf(id)<0)return;
     var s=d.getElementById(id), b=s&&$('.tile-btn',s);
     if(b&&b.getAttribute('aria-expanded')!=='true')toggle(b,true);
   });
@@ -1670,11 +1682,23 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
       if(nOpen)nOpen.addEventListener('click',function(){openNews(nOpen)});
       $$('a[href="#actualites"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openNews(a)})});
     }
+    var aw=$('#artwin'), aOpen=$('#art-open');
+    function openArts(from){
+      if(!aw||!aw.showModal)return;
+      if(typeof setMenu==='function')setMenu(false);
+      aw.showModal(); aw.scrollTop=0; d.body.classList.add('noscroll'); aw.__from=from||aOpen;
+    }
+    if(aw){
+      $('#aw-close').addEventListener('click',function(){aw.close()});
+      aw.addEventListener('close',function(){d.body.classList.remove('noscroll');if(aw.__from&&aw.__from.focus)aw.__from.focus()});
+      if(aOpen)aOpen.addEventListener('click',function(){openArts(aOpen)});
+      $$('a[href="#articles"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openArts(a)})});
+    }
     function closeReader(){if(reader.open)reader.close()}
     if(reader){
       $('#reader-close').addEventListener('click',closeReader);
       reader.addEventListener('click',function(e){if(e.target===reader)closeReader()});
-      reader.addEventListener('close',function(){if(!(nw&&nw.open))d.body.classList.remove('noscroll');if(lastBtn)lastBtn.focus()});
+      reader.addEventListener('close',function(){if(!(nw&&nw.open)&&!(aw&&aw.open))d.body.classList.remove('noscroll');if(lastBtn)lastBtn.focus()});
     }
     function openReader(node,btn){
       if(!reader||!reader.showModal)return;
@@ -1775,6 +1799,7 @@ dialog.reader h3,dialog.reader .ntag,dialog.reader .nmeta b{font-weight:700}
         fl.appendChild(b)
       })
     }
+    var ac=$('#at-count'); if(ac&&arts.length)ac.textContent=arts.length+(arts.length>1?' analyses et notes à découvrir, signées par les Sections du HES.':' analyse à découvrir.');
     drawArts();
   })();
 
